@@ -25,7 +25,7 @@
 <link rel="preload" href="../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/landing.css?v=56">
 <link rel="stylesheet" href="../../assets/wipe.css?v=60">
-<link rel="stylesheet" href="../../assets/tool.css?v=1">
+<link rel="stylesheet" href="../../assets/tool.css?v=14">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Blur a photo: hide faces, plates and text", "description": "Blur, pixelate or black out parts of a photo, such as faces, plates and addresses. It runs in your browser and the saved copy has no location data.", "url": "https://bashubb.com/wipe/tools/blur-photo/", "image": "https://bashubb.com/wipe/assets/og/blur-photo.jpg", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "publisher": {"@type": "Organization", "name": "bashubb", "url": "https://bashubb.com/"}}</script>
 </head>
 <body>
@@ -53,7 +53,7 @@
   <a href="../../support/">Support</a>
 </div>
 
-<style>.tool{--tool-accent:#e4ff3a;--tool-on:#141413}.tool .drop{background:color-mix(in srgb,#e4ff3a 22%,transparent);border-color:#141413}.tool .drop::before{background:#141413}</style><style>#main{--tool-accent:#e4ff3a;--tool-on:#141413}.tool .drop{background:color-mix(in srgb,#e4ff3a 22%,transparent);border-color:#141413}.tool .drop::before{background:#141413}.tool-cta a.btn{background:#e4ff3a;color:#141413}</style><main id="main" class="doc-page">
+<style>.tool{--tool-accent:#e4ff3a;--tool-on:#141413}.tool .drop{background:color-mix(in srgb,#e4ff3a 22%,transparent);border-color:#141413}.tool .drop::before{background:#141413}</style><style>#main{--tool-accent:#e4ff3a;--tool-on:#141413}.tool .drop{background:color-mix(in srgb,#e4ff3a 22%,transparent);border-color:#141413}.tool .drop::before{background:#141413}.tool-cta a.btn{background:#e4ff3a;color:#141413}#main .tool-art{--ta:#8fa100;--tn:#fff}</style><main id="main" class="doc-page">
 <section class="doc-head">
   <div class="wrap doc">
     <span class="eyebrow">Free tool</span>
@@ -63,7 +63,8 @@
 </section>
 <section class="doc-body">
   <div class="wrap doc">
-  <div class="tool">
+  <div class="tool"><div class="tool-art"><svg class="art" viewBox="0 0 320 180" role="img" aria-label="A photo with a face hidden behind pixel blocks"><g transform="rotate(0 160.0 81.0)"><rect class="f2" x="60" y="16" width="200" height="130" rx="8" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><circle class="acc" cx="200.0" cy="55.0" r="13.0"/><path class="mt" d="M66 140l56.00000000000001 -49.4 40.0 28.6 28.000000000000004 -18.200000000000003 60.0 39.0z"/></g><circle class="face" cx="160" cy="70" r="22"/><path class="face" d="M128 140q0 -34 32 -34t32 34z"/><rect class="px" x="136" y="44" width="12" height="12" style="opacity:0.15"/><rect class="px" x="136" y="56" width="12" height="12" style="opacity:0.65"/><rect class="px" x="136" y="68" width="12" height="12" style="opacity:0.44999999999999996"/><rect class="px" x="136" y="80" width="12" height="12" style="opacity:0.25"/><rect class="px" x="148" y="44" width="12" height="12" style="opacity:0.44999999999999996"/><rect class="px" x="148" y="56" width="12" height="12" style="opacity:0.25"/><rect class="px" x="148" y="68" width="12" height="12" style="opacity:0.75"/><rect class="px" x="148" y="80" width="12" height="12" style="opacity:0.55"/><rect class="px" x="160" y="44" width="12" height="12" style="opacity:0.75"/><rect class="px" x="160" y="56" width="12" height="12" style="opacity:0.55"/><rect class="px" x="160" y="68" width="12" height="12" style="opacity:0.35"/><rect class="px" x="160" y="80" width="12" height="12" style="opacity:0.15"/><rect class="px" x="172" y="44" width="12" height="12" style="opacity:0.35"/><rect class="px" x="172" y="56" width="12" height="12" style="opacity:0.15"/><rect class="px" x="172" y="68" width="12" height="12" style="opacity:0.65"/><rect class="px" x="172" y="80" width="12" height="12" style="opacity:0.44999999999999996"/><path class="ln" d="M60 164h200"/><text class="txt" x="160" y="177" text-anchor="middle">faces, plates, text</text></svg><ol class="art-steps"><li><b>1</b><span>Add a photo</span></li><li><b>2</b><span>Draw over what to hide</span></li><li><b>3</b><span>Save a clean copy</span></li></ol></div>
+
     <label class="drop" id="drop" for="file">
       <strong>Choose a photo or drop it here</strong>
       <span>JPEG, PNG, WebP or HEIC (HEIC in Safari)</span>
@@ -78,8 +79,8 @@
           <button type="button" data-mode="black" aria-pressed="false">Black box</button>
         </div>
         <div class="row">
-          <div><label for="strength">Strength</label><input id="strength" type="range" min="1" max="10" value="5" style="width:100%;min-height:32px"></div>
-          <div><label for="fmt">Save as</label><select id="fmt"><option value="jpg">JPEG</option><option value="png">PNG (larger)</option></select></div>
+          <div><label for="strength"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>Strength</label><input id="strength" type="range" min="1" max="10" value="5" style="width:100%;min-height:32px"></div>
+          <div><label for="fmt"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M4 18l5-5 4 4 3-3 4 4"/></svg>Save as</label><select id="fmt"><option value="jpg">JPEG</option><option value="png">PNG (larger)</option></select></div>
         </div>
         <p class="muted" style="margin:0">Press and drag on the photo to draw a box. Set the strength before you draw.</p>
       </div>

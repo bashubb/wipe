@@ -25,7 +25,7 @@
 <link rel="preload" href="../../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/landing.css?v=56">
 <link rel="stylesheet" href="../../assets/wipe.css?v=60">
-<link rel="stylesheet" href="../../assets/tool.css?v=12">
+<link rel="stylesheet" href="../../assets/tool.css?v=14">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "EXIF viewer: see what your photo reveals", "description": "Free EXIF viewer: drop a JPEG, HEIC or PNG to see its GPS location, date and camera details. It runs in your browser, nothing is uploaded.", "url": "https://bashubb.com/wipe/tools/exif-viewer/", "image": "https://bashubb.com/wipe/assets/og/exif-viewer.jpg", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "en", "publisher": {"@type": "Organization", "name": "bashubb", "url": "https://bashubb.com/"}}</script>
 </head>
 <body>
@@ -53,7 +53,7 @@
   <a href="../../support/">Support</a>
 </div>
 
-<style>.tool{--tool-accent:#e4ff3a;--tool-on:#141413}.tool .drop{background:color-mix(in srgb,#e4ff3a 22%,transparent);border-color:#141413}.tool .drop::before{background:#141413}</style><main id="main" class="doc-page">
+<style>.tool{--tool-accent:#e4ff3a;--tool-on:#141413}.tool .drop{background:color-mix(in srgb,#e4ff3a 22%,transparent);border-color:#141413}.tool .drop::before{background:#141413}#main .tool-art{--ta:#8fa100;--tn:#fff}</style><main id="main" class="doc-page">
 <section class="doc-head">
   <div class="wrap doc">
     <span class="eyebrow">Free tool</span>
@@ -63,7 +63,8 @@
 </section>
 <section class="doc-body">
   <div class="wrap doc">
-    <div class="tool">
+    <div class="tool"><div class="tool-art"><svg class="art" viewBox="0 0 320 180" role="img" aria-label="A photo with a map pin and hidden details like GPS, date and camera"><g transform="rotate(0 100.0 80.0)"><rect class="f2" x="30" y="28" width="140" height="104" rx="8" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><circle class="acc" cx="128.0" cy="59.2" r="10.4"/><path class="mt" d="M36 126l39.2 -39.52 28.0 22.88 19.6 -14.560000000000002 42.0 31.2z"/></g><path class="acc" d="M170 14a16 16 0 0 1 16 16c0 12-16 28-16 28s-16-16-16-28a16 16 0 0 1 16-16z"/><circle class="on" cx="170" cy="30" r="5" style="fill:var(--tn)"/><rect class="f2" x="212" y="30" width="82" height="26" rx="13" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><text class="txt" x="253" y="48" text-anchor="middle">GPS</text><rect class="f2" x="212" y="68" width="82" height="26" rx="13" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><text class="txt" x="253" y="86" text-anchor="middle">Date</text><rect class="f2" x="212" y="106" width="82" height="26" rx="13" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/><text class="txt" x="253" y="124" text-anchor="middle">Camera</text><path class="ln" d="M170 72q26 -18 40 -28M170 90h40M170 108q26 8 40 12"/></svg><ol class="art-steps"><li><b>1</b><span>Drop a photo</span></li><li><b>2</b><span>Read what is hidden inside</span></li><li><b>3</b><span>Remove it before you share</span></li></ol></div>
+
       <label class="drop" id="drop" for="file">
         <strong>Choose a photo or drop it here</strong>
         <span>JPEG, HEIC, PNG or WebP</span>
